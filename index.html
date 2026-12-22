@@ -125,6 +125,8 @@ body::after{
 }
 .btn .arrow{font-size:15px;line-height:1;transform:translateY(-1px)}
 .hero-micro{margin:12px 0 0;font-size:11px;letter-spacing:.04em;color:var(--muted-2)}
+.hero-alt{margin:11px 0 0;font-size:11.5px;letter-spacing:.01em}
+.hero-alt a{color:var(--gold-l);text-decoration:none;border-bottom:1px solid rgba(212,175,55,.4);padding-bottom:1px}
 
 /* stats */
 .stats{
@@ -399,6 +401,72 @@ body::after{
 .form-pay .btn{font-size:15px}
 .form-fine{margin:11px 0 0;text-align:center;font-size:10.5px;color:var(--muted-2);line-height:1.6}
 
+/* ---------- free preview ---------- */
+.fp-card{margin-top:22px;padding:20px 17px 18px;border-radius:13px;background:var(--card);border:1px solid var(--line);box-shadow:0 24px 60px -46px rgba(212,175,55,.7)}
+.fp-field{margin:0 0 17px}
+.fp-row{display:flex;align-items:center;gap:10px}
+.fp-select{flex:1;min-width:0;appearance:none;-webkit-appearance:none;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23D4AF37' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:11px 8px;cursor:pointer}
+.fp-select:invalid{color:rgba(245,243,238,.34)}
+.fp-select option{color:#F5F3EE;background:#0D1118}
+.fp-zodiac{flex:0 0 auto;min-width:92px;text-align:center;padding:12px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(212,175,55,.07);color:var(--gold-l);font-family:var(--serif);font-size:13px;font-weight:600;letter-spacing:-.02em;line-height:1.4;white-space:nowrap}
+.fp-zodiac.off{color:rgba(245,243,238,.3);font-family:inherit;font-weight:400;font-size:11.5px;border-color:var(--line-2);background:transparent}
+.fp-topics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.fp-topics label{display:block;cursor:pointer}
+.fp-topics input{position:absolute;opacity:0;width:1px;height:1px}
+.fp-topics span{display:flex;align-items:center;justify-content:center;padding:12px 6px;border-radius:8px;border:1px solid rgba(245,243,238,.1);background:#0D1118;font-size:12.5px;font-weight:600;color:var(--muted);transition:.16s;letter-spacing:-.02em}
+.fp-topics label:hover span{border-color:rgba(212,175,55,.35)}
+.fp-topics input:checked + span{background:linear-gradient(180deg,#2A2416,#231E12);color:var(--gold-l);border-color:rgba(212,175,55,.55);box-shadow:inset 0 0 0 1px rgba(212,175,55,.3)}
+.fp-topics input:focus-visible + span{outline:2px solid rgba(212,175,55,.5);outline-offset:2px}
+.fp-err{margin:0 0 11px;font-size:11.5px;color:#EBA08F;line-height:1.5}
+.fp-note{margin:11px 0 0;font-size:10.5px;line-height:1.65;color:var(--muted-2);text-align:center;word-break:keep-all}
+.fp-result{margin-top:14px;padding:21px 17px 19px;border-radius:13px;border:1px solid rgba(212,175,55,.5);background:linear-gradient(180deg,#171C28,#10141E);box-shadow:0 26px 60px -40px rgba(212,175,55,.8);scroll-margin-top:16px;animation:fpIn .34s ease both}
+@keyframes fpIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fp-res-badge{display:block;font-size:9px;letter-spacing:.2em;color:var(--gold);line-height:1.4}
+.fp-res-title{margin:7px 0 0;font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.5;letter-spacing:-.03em;color:#fff;word-break:keep-all}
+.fp-res-title em{font-style:normal;color:var(--gold-l)}
+.fp-res-line{margin:13px 0 0;padding:13px 15px;border-left:2px solid var(--gold);background:rgba(212,175,55,.07);border-radius:0 8px 8px 0;font-family:var(--serif);font-weight:500;font-size:15.5px;line-height:1.65;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+.fp-timing{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 0}
+.fp-timing > div{padding:10px 12px;border-radius:8px;border:1px solid var(--line-2);background:rgba(11,13,18,.45)}
+.fp-timing span{display:block;font-size:9px;letter-spacing:.14em;color:var(--gold);margin-bottom:3px}
+.fp-timing b{display:block;font-family:var(--serif);font-weight:600;font-size:14px;letter-spacing:-.01em;color:var(--gold-l)}
+.fp-timing .guard span{color:rgba(245,243,238,.42)}
+.fp-timing .guard b{color:rgba(245,243,238,.78)}
+.fp-boxes{display:grid;gap:9px;margin:12px 0 0}
+.fp-box{padding:13px 14px;border-radius:9px;border:1px solid var(--line-2);background:rgba(11,13,18,.45)}
+.fp-box .k{display:block;font-size:9.5px;letter-spacing:.14em;color:var(--gold);margin-bottom:8px;font-weight:600}
+.fp-tags{display:flex;flex-wrap:wrap;gap:6px}
+.fp-tags i{font-style:normal;padding:5px 11px;border-radius:999px;border:1px solid rgba(212,175,55,.35);background:rgba(212,175,55,.08);font-size:11.5px;color:var(--gold-l);letter-spacing:-.01em}
+.fp-box p{margin:0;font-size:12.5px;line-height:1.7;color:rgba(245,243,238,.86);word-break:keep-all}
+.fp-box ul{list-style:none;margin:0;padding:0}
+.fp-box li{position:relative;padding:3px 0 3px 13px;font-size:12px;line-height:1.6;color:rgba(245,243,238,.82);word-break:keep-all}
+.fp-box li::before{content:"·";position:absolute;left:2px;top:3px;color:var(--gold);font-weight:700}
+.fp-cta{margin-top:15px}
+.fp-disc{margin:11px 0 0;font-size:10px;line-height:1.65;color:var(--muted-2);text-align:center;word-break:keep-all}
+@media (max-width:359px){
+  .fp-topics span{font-size:11.5px}
+  .fp-zodiac{min-width:80px;font-size:12px}
+  .fp-res-line{font-size:14.5px}
+  .osteps{gap:10px}
+  .osteps li{padding:10px 4px 9px}
+  .osteps span{font-size:10px;letter-spacing:-.03em}
+  .osteps li:not(:last-child)::after{right:-8px;font-size:10px}
+}
+
+/* ---------- sample strip (report) ---------- */
+.sample-strip{display:grid;gap:0;margin:20px 0 0;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:rgba(20,24,34,.55)}
+.sample-strip > div{padding:12px 14px;border-bottom:1px solid var(--line-2)}
+.sample-strip > div:last-child{border-bottom:0}
+.sample-strip span{display:block;font-size:8.5px;letter-spacing:.16em;color:var(--gold);margin-bottom:3px}
+.sample-strip b{display:block;font-family:var(--serif);font-weight:600;font-size:13.5px;line-height:1.45;letter-spacing:-.02em;color:#fff}
+.sample-strip i{display:block;margin-top:2px;font-style:normal;font-size:10.5px;line-height:1.55;color:var(--muted)}
+
+/* ---------- order steps ---------- */
+.osteps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 0;padding:0}
+.osteps li{position:relative;padding:12px 7px 11px;border-radius:9px;border:1px solid var(--line);background:rgba(212,175,55,.06);text-align:center}
+.osteps li:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--gold);line-height:1;z-index:2}
+.osteps b{display:block;font-family:var(--serif);font-weight:600;font-size:8.5px;letter-spacing:.14em;color:var(--gold)}
+.osteps span{display:block;margin-top:4px;font-size:11px;font-weight:600;line-height:1.45;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+
 /* ---------- faq ---------- */
 .faq{margin-top:18px;border-top:1px solid var(--line-2)}
 .faq details{border-bottom:1px solid var(--line-2)}
@@ -589,9 +657,18 @@ body::after{
   .flow b{display:block;width:auto}
   .flow span{display:block;margin-top:2px;font-size:13px}
   .flow i{display:block;margin-top:6px}
-  .previews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;overflow:visible;margin:24px 0 0;padding:0}
+  .previews{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:dense;gap:14px;overflow:visible;margin:24px 0 0;padding:0}
   .pcard{flex:none;max-width:none}
-  .pimg img{height:340px}
+  .pcard:nth-child(2){grid-column:1/-1}
+  .pimg img{height:auto}
+  .pcard:nth-child(2) .pimg img{aspect-ratio:2518 / 1754}
+  .fp-card{padding:24px 22px 22px}
+  .fp-result{padding:24px 22px 22px}
+  .fp-boxes{grid-template-columns:1fr 1fr}
+  .fp-box.wide{grid-column:1/-1}
+  .sample-strip{grid-template-columns:repeat(3,1fr)}
+  .sample-strip > div{border-bottom:0;border-right:1px solid var(--line-2)}
+  .sample-strip > div:last-child{border-right:0}
   .hero h1{font-size:44px}
   .bottombar{padding-left:22px;padding-right:22px}
   .notice{padding:22px 20px}
@@ -626,8 +703,9 @@ body::after{
         <b>16페이지 프라이빗 자산 리포트</b>로 해부합니다.
       </p>
       <div class="hero-cta">
-        <a href="#order" class="btn btn-gold" data-scroll="order">내 재벌사주 리포트 확인하기 <span class="arrow" aria-hidden="true">→</span></a>
-        <p class="hero-micro">정통 만세력 진태양시 보정 · 카카오페이 결제</p>
+        <a href="#preview" class="btn btn-gold" data-scroll="preview">무료로 내 2027 재물 기운 보기 <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="hero-alt"><a href="#order" data-scroll="order">리포트 바로 신청하기</a></p>
+        <p class="hero-micro">30초 무료 맛보기 · 정통 만세력 진태양시 보정 · 카카오페이 결제</p>
       </div>
       <ul class="stats">
         <li><b>16P</b><span>PB식 자산 리포트</span></li>
@@ -660,11 +738,76 @@ body::after{
     </div>
   </section>
 
-  <!-- 01 COMPARISON -->
+  <!-- 01 FREE PREVIEW -->
+  <section class="section" id="preview">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-meta"><span class="sec-no">01</span><span class="sec-eyebrow">FREE 30-SEC PREVIEW</span></div>
+        <h2>결제 전, 내 2027년<br><em>재물 기운 맛보기</em></h2>
+        <p class="sec-sub">출생연도(띠)와 지금 가장 궁금한 분야만 골라 보세요. 2027년 정미(丁未)년의 기운과 띠별 오행으로 본 한 줄 재물 운세를 바로 보여드립니다.</p>
+      </div>
+
+      <div class="fp-card">
+        <div class="fp-field">
+          <label class="lbl" for="fpYear">출생연도<span class="req">*</span>
+            <span class="hint">양력 기준. 설·입춘 경계에 태어났다면 띠가 하루 이틀 다를 수 있어 정식 리포트에서 만세력으로 정확히 봅니다.</span>
+          </label>
+          <div class="fp-row">
+            <select class="inp fp-select" id="fpYear" required aria-describedby="fpZodiac">
+              <option value="" selected disabled>출생연도 선택</option>
+            </select>
+            <span class="fp-zodiac off" id="fpZodiac" aria-live="polite">띠 자동 표시</span>
+          </div>
+        </div>
+
+        <div class="fp-field">
+          <span class="lbl" id="fpTopicLbl">지금 가장 궁금한 것<span class="req">*</span></span>
+          <div class="fp-topics" role="radiogroup" aria-labelledby="fpTopicLbl">
+            <label><input type="radio" name="fpTopic" value="work"><span>사업·직장</span></label>
+            <label><input type="radio" name="fpTopic" value="invest"><span>투자·자산</span></label>
+            <label><input type="radio" name="fpTopic" value="side"><span>부업·수익화</span></label>
+            <label><input type="radio" name="fpTopic" value="change"><span>이직·전환기</span></label>
+          </div>
+        </div>
+
+        <p class="fp-err" id="fpErr" role="alert" hidden>출생연도와 궁금한 분야를 하나씩 골라 주세요.</p>
+        <button class="btn btn-gold" type="button" id="fpBtn">내 2027 재물 기운 보기 <span class="arrow" aria-hidden="true">→</span></button>
+        <p class="fp-note">서버 전송·저장 없이 화면에서만 계산하는 무료 맛보기입니다. 전통 띠 기운을 바탕으로 한 참고이며, 정식 16쪽 리포트의 원국 분석과는 깊이가 다릅니다.</p>
+      </div>
+
+      <div class="fp-result" id="fpResult" role="region" aria-live="polite" aria-label="2027년 재물 기운 무료 맛보기 결과" hidden>
+        <span class="fp-res-badge">2027 丁未年 · FREE PREVIEW</span>
+        <h3 class="fp-res-title" id="fpResTitle"></h3>
+        <p class="fp-res-line" id="fpResLine"></p>
+        <div class="fp-timing">
+          <div><span>문이 열리는 달</span><b id="fpGold">—</b></div>
+          <div class="guard"><span>방어할 달</span><b id="fpGuard">—</b></div>
+        </div>
+        <div class="fp-boxes">
+          <div class="fp-box">
+            <span class="k">핵심 키워드</span>
+            <div class="fp-tags" id="fpTags"></div>
+          </div>
+          <div class="fp-box">
+            <span class="k">조심할 포인트</span>
+            <p id="fpCaution"></p>
+          </div>
+          <div class="fp-box wide">
+            <span class="k">정식 16쪽 리포트에서 더 자세히 보는 것</span>
+            <ul id="fpMore"></ul>
+          </div>
+        </div>
+        <a href="#order" class="btn btn-gold fp-cta" data-scroll="order">정식 16쪽 재벌사주 리포트 신청하기 <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="fp-disc">이 맛보기는 출생연도 띠의 오행과 2027년 기운만으로 본 무료 참고입니다. 생년월일시 여덟 글자를 만세력으로 풀어낸 정식 리포트와는 깊이가 다르며, 투자·의료·법률 판단을 대신하지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 COMPARISON -->
   <section class="section" id="why">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-meta"><span class="sec-no">01</span><span class="sec-eyebrow">WHY THE ARCHIVE</span></div>
+        <div class="sec-meta"><span class="sec-no">02</span><span class="sec-eyebrow">WHY THE ARCHIVE</span></div>
         <h2>5천 원짜리 운세 vs<br><em>THE ARCHIVE 재벌사주</em></h2>
         <p class="sec-sub">같은 사주라도 어디에 물어보느냐에 따라 답이 달라집니다. 무엇이 다른지 표로 먼저 보세요.</p>
       </div>
@@ -700,13 +843,19 @@ body::after{
     </div>
   </section>
 
-  <!-- 02 PREVIEW -->
+  <!-- 03 PREVIEW -->
   <section class="section" id="report">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-meta"><span class="sec-no">02</span><span class="sec-eyebrow">THE REPORT</span></div>
+        <div class="sec-meta"><span class="sec-no">03</span><span class="sec-eyebrow">THE REPORT</span></div>
         <h2>실제 받아보시는<br><em>16페이지 중 일부</em>입니다</h2>
-        <p class="sec-sub">표지부터 원국, 2027년 타임라인까지 그대로 공개합니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+        <p class="sec-sub">표지부터 원국, 2027년 타임라인, 쉬운 1분 핵심 요약까지 그대로 공개합니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+      </div>
+
+      <div class="sample-strip" aria-label="샘플 리포트 핵심 미리보기">
+        <div><span>SAMPLE · 김서연 님</span><b>THE REFINER</b><i>원석을 브랜드로 바꾸는 정재형 큐레이터</i></div>
+        <div><span>수익 포트폴리오</span><b>45 · 25 · 18 · 12</b><i>지식 상품 · 도달 자산 · 제휴 · 브랜드</i></div>
+        <div><span>2027 골든타임</span><b>4월 정점 · 12월 최대</b><i>8~10월은 방어, 큰 결정은 11월로</i></div>
       </div>
 
       <div class="previews" role="list">
@@ -742,16 +891,27 @@ body::after{
           <p>언제 밀고 언제 멈출지. 12개월을 골든타임과 방어구간으로 나눠 월별로 지정합니다.</p>
         </div>
       </article>
+
+      <article class="pcard" role="listitem">
+        <button class="pimg" type="button" aria-label="쉬운 1분 핵심 요약 페이지 미리보기 크게 보기">
+          <img src="preview-4.png" alt="어려운 한자 없이 세 줄로 정리한 2027년 쉬운 1분 핵심 요약 페이지 (샘플)" loading="lazy">
+        </button>
+        <div class="pmeta">
+          <span class="pno">EASY SUMMARY · NEW</span>
+          <h3>쉬운 1분 핵심 요약</h3>
+          <p>리포트 마지막 장. 한자 대신 쉬운 말로 세 줄 요약, 2027년 돈이 들어오는 시기, 돈을 막는 습관, 바로 할 일 3가지를 정리했습니다.</p>
+        </div>
+      </article>
       </div>
-      <p class="pfoot">← 옆으로 넘겨 3장을 모두 확인해 보세요</p>
+      <p class="pfoot">← 옆으로 넘겨 4장을 모두 확인해 보세요</p>
     </div>
   </section>
 
-  <!-- 03 PACKAGE -->
+  <!-- 04 PACKAGE -->
   <section class="section" id="package">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-meta"><span class="sec-no">03</span><span class="sec-eyebrow">PACKAGE</span></div>
+        <div class="sec-meta"><span class="sec-no">04</span><span class="sec-eyebrow">PACKAGE</span></div>
         <h2>두 가지 패키지</h2>
         <p class="sec-sub">리포트 16페이지는 같습니다. 10년 대운과 개인 고민 답변까지 담을지로 나뉩니다.</p>
       </div>
@@ -799,14 +959,20 @@ body::after{
     </div>
   </section>
 
-  <!-- 04 ORDER -->
+  <!-- 05 ORDER -->
   <section class="section" id="order">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-meta"><span class="sec-no">04</span><span class="sec-eyebrow">ORDER</span></div>
+        <div class="sec-meta"><span class="sec-no">05</span><span class="sec-eyebrow">ORDER</span></div>
         <h2>리포트 신청 정보</h2>
         <p class="sec-sub">정확한 원국을 위해 태어난 시각까지 적어 주세요. 만세력으로 다시 보정합니다.</p>
       </div>
+
+      <ol class="osteps" aria-label="주문 진행 3단계">
+        <li><b>STEP 01</b><span>주문 접수</span></li>
+        <li><b>STEP 02</b><span>카카오페이 입금 확인</span></li>
+        <li><b>STEP 03</b><span>영업일 24시간 내 메일 PDF 발송</span></li>
+      </ol>
 
       <p class="sel-note">선택한 패키지 <b id="selName">PREMIUM</b> · <b id="selPrice">29,000원</b><a href="#package" data-scroll="package">변경</a></p>
 
@@ -885,11 +1051,11 @@ body::after{
     </div>
   </section>
 
-  <!-- FAQ -->
+  <!-- 06 FAQ -->
   <section class="section" id="faq">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-meta"><span class="sec-no">05</span><span class="sec-eyebrow">FAQ</span></div>
+        <div class="sec-meta"><span class="sec-no">06</span><span class="sec-eyebrow">FAQ</span></div>
         <h2>자주 묻는 질문</h2>
       </div>
 
@@ -1063,6 +1229,121 @@ body::after{
     r.addEventListener('change', function(){ setPkg(r.value); });
   });
   setPkg('premium');
+
+  /* ---------- free preview · 2027 띠·오행 기반 (서버 전송·저장 없음) ---------- */
+  var FP_ZODIAC = [
+    { name:'쥐', han:'子', el:'水', gold:'3월 · 5월', guard:'7월 · 10월',
+      keywords:['재물 기회','과로 주의','계산'],
+      caution:'과로와 수면 부족이 그대로 지출로 이어져요. 방어할 달의 큰 계약·결제는 한 번 더 확인하세요.',
+      lines:{ work:'일이 늘고 책임이 커지는 해. 성과를 숫자로 남기면 평가가 따라옵니다.', invest:'들어오는 돈과 나가는 돈이 함께 커집니다. 큰 결제일수록 하루 묵혔다 결정하세요.', side:'부업의 물길이 열립니다. 여러 개보다 하나를 깊게 파야 남습니다.', change:'이직·이사는 서두르지 말고 문이 열리는 달에 움직이세요. 몸이 먼저 신호를 보냅니다.' } },
+    { name:'소', han:'丑', el:'土', gold:'9월 · 12월', guard:'7월 · 10월',
+      keywords:['변화','정리','문서'],
+      caution:'계약서 문구와 가까운 사이의 돈 문제가 마찰이 되기 쉬워요. 말보다 서류로 정리하세요.',
+      lines:{ work:'조직 안에서 자리나 업무가 바뀔 수 있는 해. 바뀌는 쪽을 택하면 내실이 남습니다.', invest:'고정 지출과 큰 지출이 흔들리기 쉬워요. 문이 열리는 달 전에 결산해 두세요.', side:'묵혀 둔 결과물이 드디어 팔리는 해. 새 기획보다 손에 있는 것부터 꺼내세요.', change:'이직·이사·계약 변경이 자연스럽게 찾아옵니다. 좋은 문이 열리는 달에 움직이세요.' } },
+    { name:'호랑이', han:'寅', el:'木', gold:'4월 · 10월', guard:'8월 · 9월',
+      keywords:['표현','상품화','계약'],
+      caution:'의욕이 앞서 계획보다 크게 벌리기 쉬워요. 방어할 달의 동업·투자 제안은 천천히.',
+      lines:{ work:'말과 아이디어가 곧 실적이 되는 해. 제안·발표·영업에서 존재감이 커집니다.', invest:'재능이 돈으로 바뀌는 통로가 열립니다. 문이 열리는 달 전에 수익 구조를 만들어 두세요.', side:'콘텐츠·상품·서비스 중 하나를 골라 밖으로 꺼내면 반응이 옵니다.', change:'새 판을 벌이기 좋은 해예요. 다만 방어할 달의 과한 확장은 금물, 그 전에 기반을 다지세요.' } },
+    { name:'토끼', han:'卯', el:'木', gold:'4월 · 7월', guard:'8월 · 9월',
+      keywords:['합','협업','축적'],
+      caution:'정에 휩쓸려 지출하기 쉬워요. 빌려주는 돈과 보증은 올해만큼은 정중히 거절하세요.',
+      lines:{ work:'사람을 통해 일이 들어오는 해. 소개·협업·파트너십이 실적을 만듭니다.', invest:'작은 것이 모여 커지는 해예요. 문이 열리는 달부터 적립을 이어 가면 힘이 발휘됩니다.', side:'동업·제휴·콜라보가 부업을 키웁니다. 혼자보다 둘이 나눠 가질 때 커져요.', change:'인연을 따라 새 자리가 열립니다. 문이 열리는 달에 옮기는 것이 유리해요.' } },
+    { name:'용', han:'辰', el:'土', gold:'8월 · 12월', guard:'7월 · 10월',
+      keywords:['내실','자격','체질'],
+      caution:'몸이 무거워지고 소화·체중 관리가 필요해요. 방어할 달은 일정을 줄이세요.',
+      lines:{ work:'한 자리에서 실력을 쌓는 해. 자격·연수·학습이 다음 해 연봉으로 돌아옵니다.', invest:'큰돈을 움직이기보다 지키는 해예요. 문이 열리는 달 전에 포트폴리오를 점검하세요.', side:'배운 것을 수익화할 준비를 하는 해. 가을 이후에 첫 수확이 보입니다.', change:'크게 움직이기보다 실력을 다지는 해. 연말에 다음 자리가 보입니다.' } },
+    { name:'뱀', han:'巳', el:'火', gold:'8월 · 10월', guard:'5월 · 11월',
+      keywords:['평판','절제','동료'],
+      caution:'뜨거운 의욕만큼 지출이 따라옵니다. 방어할 달에는 큰 지출과 보증을 피하세요.',
+      lines:{ work:'동료와 경쟁이 치열하지만 평판은 올라가는 해. 이름을 남길 일을 해 두세요.', invest:'수익 기회가 보이지만 여럿이 나눠 갖는 해예요. 몫을 먼저 정해 두세요.', side:'남들과 다른 각도가 차별화가 됩니다. 비슷한 상품보다 내 색을 살리세요.', change:'새 자리 제안이 오면 문이 열리는 달에 결정하세요. 방어할 달의 즉흥 이직은 금물.' } },
+    { name:'말', han:'午', el:'火', gold:'4월 · 9월', guard:'6월 · 12월',
+      keywords:['활동','소진','수확'],
+      caution:'과로·과음·과소비가 한 세트로 찾아와요. 방어할 달은 일정을 절반으로 줄이세요.',
+      lines:{ work:'바쁘고 일도 많지만 성과가 따라오는 해. 숫자로 남길 수 있는 일에 집중하세요.', invest:'들어오는 돈도 나가는 돈도 많은 해. 통장을 목적별로 나눠 두면 시원합니다.', side:'여러 가지가 동시에 굴러갑니다. 하나만 남기고 나머지는 정리하는 게 이득이에요.', change:'에너지가 넘쳐 움직이고 싶지만 문이 열리는 달에 결정하세요. 방어할 달은 쉬어가는 달이에요.' } },
+    { name:'양', han:'未', el:'土', gold:'9월 · 12월', guard:'6월 · 10월',
+      keywords:['재정비','창고','새출발'],
+      caution:'같은 기운이 겹치는 해라 고집이 나올 수 있어요. 방어할 달의 결정은 한 번 더.',
+      lines:{ work:'나이의 문턱이자 새 방향을 점검하는 해. 문이 열리는 달에 새 판이 보입니다.', invest:'12년 주기로 재물의 틀을 다시 짜는 해예요. 1~3월에 정산하고 새 비중을 정하세요.', side:'묵혀 둔 것을 꺼내는 해. 새 기획보다 기존 결과물의 두 번째 판이 잘 팔립니다.', change:'올해는 전환의 해입니다. 문이 열리는 달에 옮기는 것이 길해요.' } },
+    { name:'원숭이', han:'申', el:'金', gold:'4월 · 12월', guard:'6월 · 8월',
+      keywords:['승진','자격','신뢰'],
+      caution:'책임이 커진 만큼 과로하기 쉬워요. 방어할 달은 쉬고 큰 결정은 미루세요.',
+      lines:{ work:'승진·자격·계약에 유리한 해. 문이 열리는 달에 좋은 소식이 올 가능성이 높아요.', invest:'제도·기관을 통한 안정적 수익이 잘 맞습니다. 문이 열리는 달 전에 가입·정비하세요.', side:'직함과 신뢰를 등에 업고 부업이 커지는 해. 강의·자문 같은 형태가 어울려요.', change:'이직·승진 제안이 들어오는 해. 문이 열리는 달 이후에 협상하면 더 좋은 조건이 됩니다.' } },
+    { name:'닭', han:'酉', el:'金', gold:'3월 · 12월', guard:'6월 · 9월',
+      keywords:['경쟁','집중','수확'],
+      caution:'압박을 견디다 몸이 먼저 지칠 수 있어요. 방어할 달의 무리한 일정과 결정은 피하세요.',
+      lines:{ work:'경쟁 속에서 집중력이 빛나는 해. 문이 열리는 달의 성적표가 중요합니다.', invest:'빠른 수익보다 정밀한 계산이 필요한 해. 손절선을 미리 정해 두세요.', side:'완성도를 높여야 팔리는 해. 출시보다 다듬기에 시간을 쓰세요.', change:'도전적인 자리가 눈에 띄지만 방어할 달은 몸을 돌보세요. 문이 열리는 달이 기회입니다.' } },
+    { name:'개', han:'戌', el:'土', gold:'9월 · 11월', guard:'7월 · 10월',
+      keywords:['조율','계약','신뢰'],
+      caution:'가까운 사람과의 돈 거래·계약서 문구가 마찰이 되기 쉬워요. 방어할 달은 큰 결정을 미루세요.',
+      lines:{ work:'가까운 사이일수록 조심해야 하는 해. 계약·약속은 문서로 남기면 안전합니다.', invest:'큰 결정보다 조율의 해. 문이 열리는 달 전에 정산하고 계약을 정리하세요.', side:'혼자보다 팀이 되어야 부업이 커집니다. 문이 열리는 달에 협업의 결실이 보입니다.', change:'옮기기 전에 정리할 것이 많은 해. 문이 열리는 달 이후에 움직이면 마찰이 줄어요.' } },
+    { name:'돼지', han:'亥', el:'水', gold:'2월 · 7월', guard:'1월 · 10월',
+      keywords:['협업','합','축적'],
+      caution:'사람에게 엮여 지출이 새기 쉬워요. 방어할 달의 큰 결제와 보증은 한 번 더 확인하세요.',
+      lines:{ work:'협업과 합에 강한 해. 함께하는 사람을 잘 고르면 문이 열리는 달에 성과가 커집니다.', invest:'돈이 합으로 들어오는 해. 문이 열리는 달 전에 저축·적립을 시작하고 방어할 달은 지키세요.', side:'같이 하는 부업이 잘 맞습니다. 공동 창작·제휴·추천 구조가 힘을 발휘해요.', change:'한 번에 크게 옮기기보다 두 걸음으로 나눠 움직이세요. 문이 열리는 달이 적기입니다.' } }
+  ];
+  var FP_TOPIC = {
+    work:{ label:'사업·직장', more:['원국 십신으로 본 일·조직 운의 구조','2027년 계약·승진·런칭이 열리는 12개월 지도','돈을 가져오는 귀인과 마찰을 부르는 사람의 유형'] },
+    invest:{ label:'투자·자산', more:['오행 분포·용신 기준 최적 수익 포트폴리오 비율','2027년 골든타임과 방어구간 12개월 타임라인','재물의 그릇과 돈이 새는 구멍 3곳'] },
+    side:{ label:'부업·수익화', more:['부자 아키타입 진단 — 내 부의 형태','재능을 상품으로 바꾸는 통로(식상) 분석','정가·반복·제휴 중 내게 맞는 수익 구조'] },
+    change:{ label:'이직·전환기', more:['10년 대운으로 보는 지금 서 있는 계절','2027년 이동·확장·계약의 적기와 방어구간','전환기에 남길 것과 버릴 것'] }
+  };
+  var fpYear = $('#fpYear'), fpZodiac = $('#fpZodiac'), fpRes = $('#fpResult'), fpErr = $('#fpErr');
+  if(fpYear){
+    for(var fy = 2012; fy >= 1940; fy--){
+      var fo = document.createElement('option');
+      fo.value = String(fy); fo.textContent = fy + '년생';
+      fpYear.appendChild(fo);
+    }
+  }
+  function fpZodiacOf(y){ return FP_ZODIAC[((y - 4) % 12 + 12) % 12]; }
+  function fpTopicSel(){ var r = document.querySelector('input[name=fpTopic]:checked'); return r ? r.value : ''; }
+  function fpRender(){
+    var y = parseInt(fpYear.value, 10), t = fpTopicSel();
+    if(!(y >= 1900 && y <= 2100) || !FP_TOPIC[t] || !fpYear) return;
+    var z = fpZodiacOf(y), tp = FP_TOPIC[t];
+    fpZodiac.classList.remove('off');
+    fpZodiac.textContent = z.name + '띠 · ' + z.han + z.el;
+    $('#fpResTitle').innerHTML = y + '년생 · ' + z.name + '띠(' + z.han + '·' + z.el + ')의 <em>2027년 ' + tp.label + '</em>';
+    $('#fpResLine').textContent = z.lines[t];
+    $('#fpGold').textContent = z.gold;
+    $('#fpGuard').textContent = z.guard;
+    var tags = $('#fpTags'); tags.innerHTML = '';
+    z.keywords.forEach(function(k){ var el = document.createElement('i'); el.textContent = k; tags.appendChild(el); });
+    $('#fpCaution').textContent = z.caution;
+    var more = $('#fpMore'); more.innerHTML = '';
+    tp.more.forEach(function(k){ var li = document.createElement('li'); li.textContent = k; more.appendChild(li); });
+    fpRes.hidden = false;
+  }
+  if(fpYear){
+    fpYear.addEventListener('change', function(){
+      var y = parseInt(fpYear.value, 10);
+      if(y >= 1900 && y <= 2100){
+        var z = fpZodiacOf(y);
+        fpZodiac.classList.remove('off');
+        fpZodiac.textContent = z.name + '띠 · ' + z.han + z.el;
+      }
+      fpErr.hidden = true;
+      if(!fpRes.hidden) fpRender();
+    });
+    $$('input[name=fpTopic]').forEach(function(r){
+      r.addEventListener('change', function(){
+        fpErr.hidden = true;
+        if(!fpRes.hidden) fpRender();
+      });
+    });
+    $('#fpBtn').addEventListener('click', function(){
+      var y = fpYear.value, t = fpTopicSel();
+      if(!y || !t){
+        fpErr.textContent = (!y && !t) ? '출생연도와 궁금한 분야를 하나씩 골라 주세요.' : (!y ? '출생연도를 골라 주세요.' : '궁금한 분야를 하나 골라 주세요.');
+        fpErr.hidden = false;
+        (y ? $('.fp-topics') : fpYear).scrollIntoView({ behavior:'smooth', block:'center' });
+        return;
+      }
+      fpErr.hidden = true;
+      fpRender();
+      setTimeout(function(){ fpRes.scrollIntoView({ behavior:'smooth', block:'nearest' }); }, 60);
+    });
+  }
 
   /* ---------- smooth scroll ---------- */
   $$('[data-scroll]').forEach(function(a){
